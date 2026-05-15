@@ -1,0 +1,139 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Clickable Buttons</title>
+
+  <style>
+
+    body{
+      font-family: Arial, sans-serif;
+      background:#111;
+      color:white;
+      padding:30px;
+    }
+
+    h2{
+      margin-top:40px;
+      color:#c0392b;
+    }
+
+    button{
+      cursor:pointer;
+      transition:0.3s;
+      font-size:16px;
+    }
+
+    
+    button:active{
+      transform:scale(0.95);
+    }
+
+    .uber-btn{
+      background:black;
+      color:white;
+      border:none;
+      width:140px;
+      height:50px;
+    }
+
+    .uber-btn:hover{
+      background:#333;
+    }
+
+    .amazon-btn{
+      background:#8b0000;
+      color:white;
+      border:none;
+      width:200px;
+      height:45px;
+      border-radius:25px;
+    }
+
+    .amazon-btn:hover{
+      background:#5c0000;
+    }
+
+    .github-btn{
+      background:#4d0000;
+      color:white;
+      border:none;
+      width:160px;
+      height:50px;
+      border-radius:8px;
+      font-weight:bold;
+    }
+
+    .github-btn:hover{
+      box-shadow:0 4px 12px rgba(139,0,0,0.6);
+    }
+
+    .bootstrap-start{
+      background:#700000;
+      color:white;
+      border:none;
+      width:130px;
+      height:45px;
+      border-radius:6px;
+      font-weight:bold;
+    }
+
+    .bootstrap-download{
+      background:white;
+      color:#8b0000;
+      border:1px solid #8b0000;
+      width:130px;
+      height:45px;
+      border-radius:6px;
+      font-weight:bold;
+    }
+
+    .linkedin-apply{
+      background:#8b0000;
+      color:white;
+      border:none;
+      width:260px;
+      height:50px;
+      border-radius:25px;
+      font-weight:bold;
+    }
+
+    .linkedin-save{
+      background:white;
+      color:#8b0000;
+      border:2px solid #8b0000;
+      width:120px;
+      height:50px;
+      border-radius:25px;
+      font-weight:bold;
+    }
+
+  </style>
+</head>
+
+<body>
+
+  <h2>2a. Uber</h2>
+  <button class="uber-btn">Request now</button>
+
+  <h2>2b. Amazon</h2>
+  <button class="amazon-btn">Add to Cart</button>
+
+  <h2>2c. GitHub</h2>
+  <button class="github-btn">Sign up</button>
+
+  <h2>2d. Bootstrap</h2>
+
+  <button class="bootstrap-start">Get started</button>
+
+  <button class="bootstrap-download">Download</button>
+
+  <h2>2e. LinkedIn</h2>
+
+  <button class="linkedin-apply">Apply on company website</button>
+
+  <button class="linkedin-save">Save</button>
+
+</body>
+</html>
